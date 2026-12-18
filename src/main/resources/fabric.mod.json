@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "autoelytramace",
+  "version": "${version}",
+  "name": "Auto Elytra Mace",
+  "description": "Client-side helper that cancels Elytra gliding on a Mace hit and re-engages flight afterward.",
+  "authors": ["Mydemons2354"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.autoelytramace.AutoElytraMaceClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
